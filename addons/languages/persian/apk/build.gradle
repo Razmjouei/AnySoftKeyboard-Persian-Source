@@ -4,6 +4,15 @@ ext.closedTestingTrackName = 'alpha'
 
 apply from: "$rootDir/addons/gradle/pack_apk.gradle"
 
+android {
+    buildTypes {
+        debug {
+            // installs next to the official Persian pack
+            applicationIdSuffix ".cd"
+        }
+    }
+}
+
 dependencies {
     implementation project(path: ':addons:languages:persian:pack')
 }

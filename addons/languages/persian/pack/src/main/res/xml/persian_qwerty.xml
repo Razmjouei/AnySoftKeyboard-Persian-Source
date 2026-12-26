@@ -6,6 +6,20 @@
       >
     <!-- "android:keyWidth" specify the default width of a key. In this example, 10% of parent (the whole keyboard) -->
 
+    <!-- ردیف اعداد فارسی: جای ردیف مشترک را فقط در همین کیبورد می‌گیرد -->
+    <Row android:rowEdgeFlags="top" android:keyWidth="10%p" android:keyHeight="@integer/key_short_height">
+        <Key android:codes="1777" android:keyLabel="۱" ask:shiftedCodes="33" android:popupKeyboard="@xml/popup_fa_1" android:keyEdgeFlags="left"/>
+        <Key android:codes="1778" android:keyLabel="۲" ask:shiftedCodes="64" android:popupKeyboard="@xml/popup_fa_2"/>
+        <Key android:codes="1779" android:keyLabel="۳" ask:shiftedCodes="35" android:popupKeyboard="@xml/popup_fa_3"/>
+        <Key android:codes="1780" android:keyLabel="۴" ask:shiftedCodes="36" android:popupKeyboard="@xml/popup_fa_4"/>
+        <Key android:codes="1781" android:keyLabel="۵" ask:shiftedCodes="1642" android:popupKeyboard="@xml/popup_fa_5"/>
+        <Key android:codes="1782" android:keyLabel="۶" ask:shiftedCodes="94" android:popupKeyboard="@xml/popup_fa_6"/>
+        <Key android:codes="1783" android:keyLabel="۷" ask:shiftedCodes="38" android:popupKeyboard="@xml/popup_fa_7"/>
+        <Key android:codes="1784" android:keyLabel="۸" ask:shiftedCodes="42" android:popupKeyboard="@xml/popup_fa_8"/>
+        <Key android:codes="1785" android:keyLabel="۹" ask:shiftedCodes="40" android:popupKeyboard="@xml/popup_fa_9"/>
+        <Key android:codes="1776" android:keyLabel="۰" ask:shiftedCodes="41" android:popupKeyboard="@xml/popup_fa_0" android:keyEdgeFlags="right"/>
+    </Row>
+
     <Row>
         <!-- Key attributes:
          "android:codes" : a comma separated unicode values of the keys. If you specify more than one code, then the other codes are accessible via multi-tap.
@@ -27,7 +41,7 @@
         <Key android:codes="1607" android:keyLabel="ه" android:popupKeyboard="@xml/popup_persian_heh" ask:hintLabel="هٔ"/>
         <Key android:codes="1582" android:keyLabel="خ"/>
         <Key android:codes="1581" android:keyLabel="ح"/>
-        <Key android:codes="1580" android:keyLabel="ج" android:popupCharacters="&#1643;" ask:hintLabel="٫" android:keyEdgeFlags="right"/>
+        <Key android:codes="1580" android:keyLabel="ج" android:popupCharacters="&#1643;&#1644;" ask:hintLabel="٫" android:keyEdgeFlags="right"/>
     </Row>
 
     <Row>
@@ -66,7 +80,7 @@
         <Key android:codes="8204" android:keyLabel=".|." android:popupCharacters="&#39;&#34;\u201c\u201e\u201d\u2018\u2019"/>
         <Key android:codes="32" android:keyWidth="30%p" android:popupKeyboard="@xml/popup_qwerty_space"/>
         <Key android:codes="1567" android:keyLabel="؟" android:popupCharacters="/@\u0026\u00bf\u00a1&#11822;&#8253;_-?"/>
-        <Key android:codes="46" android:keyLabel="." android:popupCharacters="!:-\u2014_\u00b7\u2026&#171;&#187;"/>
+        <Key android:codes="46" android:keyLabel="." android:popupKeyboard="@xml/popup_fa_period"/>
         <Key android:codes="10" android:keyWidth="15.45%p" android:keyEdgeFlags="right"/>
     </Row>
 

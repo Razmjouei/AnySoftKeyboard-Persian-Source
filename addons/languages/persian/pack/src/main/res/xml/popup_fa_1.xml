@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Keyboard xmlns:android="http://schemas.android.com/apk/res/android" android:keyWidth="10%p">
+    <Row>
+        <Key android:codes="33" android:keyLabel="!" android:keyEdgeFlags="left"/>
+        <Key android:codes="96" android:keyLabel="`"/>
+        <Key android:codes="126" android:keyLabel="~"/>
+        <Key android:codes="563" android:keyLabel="ȳ"/>
+        <Key android:codes="562" android:keyLabel="Ȳ" android:keyEdgeFlags="right"/>
+    </Row>
+</Keyboard>

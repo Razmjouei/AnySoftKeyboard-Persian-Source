@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Keyboard xmlns:android="http://schemas.android.com/apk/res/android" android:keyWidth="10%p">
+    <Row>
+        <Key android:codes="36" android:keyLabel="$" android:keyEdgeFlags="left"/>
+        <Key android:keyOutputText="۱/۴" android:keyLabel="۱/۴"/>
+        <Key android:keyOutputText="۳/۴" android:keyLabel="۳/۴" android:keyEdgeFlags="right"/>
+    </Row>
+</Keyboard>
