@@ -1,5 +1,4 @@
-
-name: Build Persian AnySoftKeyboard APK
+name: Build AnySoftKeyboard CD APK
 
 on:
   workflow_dispatch:
@@ -35,13 +34,21 @@ jobs:
       - name: Prepare Android environment
         run: ./scripts/ci/ci_setup.sh
 
-      - name: Build Persian APK
-        run: ./gradlew :addons:languages:persian:apk:assembleDebug
+      - name: Restore the signing key
+        env:
+          KEYSTORE: ${{ secrets.DEBUG_KEYSTORE_BASE64 }}
+        run: |
+          test -n "$KEYSTORE" || { echo "Secret DEBUG_KEYSTORE_BASE64 is missing"; exit 1; }
+          mkdir -p "$HOME/.android"
+          echo "$KEYSTORE" | base64 -d > "$HOME/.android/debug.keystore"
+
+      - name: Build keyboard APK
+        run: ./gradlew :ime:app:assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v6.0.0
         with:
-          name: Persian-Keyboard-APK
-          path: addons/languages/persian/apk/build/outputs/apk/debug/*.apk
+          name: Keyboard-CD-APK
+          path: ime/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
           retention-days: 7
