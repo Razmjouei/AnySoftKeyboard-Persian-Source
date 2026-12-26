@@ -68,8 +68,10 @@ public final class PersianMod {
       } else if (key.label != null) {
         key.label = mirror(key.label.toString());
       }
-      if (key.mShiftedCodes != null && key.mShiftedCodes.length == 1) {
-        key.mShiftedCodes = new int[] {persianCode(key.mShiftedCodes[0], digits)};
+      if (key instanceof AnyKeyboard.AnyKey anyKey
+          && anyKey.mShiftedCodes != null
+          && anyKey.mShiftedCodes.length == 1) {
+        anyKey.mShiftedCodes = new int[] {persianCode(anyKey.mShiftedCodes[0], digits)};
       }
       if (key.popupCharacters != null && key.popupCharacters.length() > 0) {
         final List<String> texts = new ArrayList<>();
@@ -98,12 +100,18 @@ public final class PersianMod {
       key.label = mirror(text);
       if (text.codePointCount(0, text.length()) == 1) {
         key.mCodes = new int[] {text.codePointAt(0)};
-        key.mShiftedCodes = key.mCodes;
+        setShiftedCodes(key, key.mCodes);
       } else {
         key.mCodes = new int[0];
-        key.mShiftedCodes = new int[0];
+        setShiftedCodes(key, new int[0]);
         key.text = text;
       }
+    }
+  }
+
+  private static void setShiftedCodes(Key key, int[] codes) {
+    if (key instanceof AnyKeyboard.AnyKey anyKey) {
+      anyKey.mShiftedCodes = codes;
     }
   }
 
