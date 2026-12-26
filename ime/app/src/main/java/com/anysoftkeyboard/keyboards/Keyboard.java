@@ -320,6 +320,9 @@ public abstract class Keyboard {
     public Drawable iconPreview;
 
     /** Width of the key, not including the gap */
+    /** Localized long-press entries, replacing popupCharacters when set. */
+    public String[] popupTexts;
+
     public int width;
 
     /** Height of the key, not including the gap */

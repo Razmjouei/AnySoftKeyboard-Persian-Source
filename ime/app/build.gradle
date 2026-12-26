@@ -69,6 +69,8 @@ android {
         }
 
         debug {
+            // installs next to the official app
+            applicationIdSuffix ".cd"
             buildConfigField("boolean", "TESTING_BUILD", "true")
         }
 
@@ -103,6 +105,8 @@ dependencies {
     implementation project(':api')
     implementation project(':addons:base')
     implementation project(':addons:languages:english:pack')
+    implementation project(':addons:languages:persian:pack')
+    implementation project(':addons:languages:greek:pack')
     implementation project(':ime:base')
     implementation project(':ime:base-rx')
     implementation project(':ime:nextword')

@@ -413,6 +413,15 @@ public abstract class AnySoftKeyboard extends AnySoftKeyboardColorizeNavBar {
 
     final InputConnection ic = getCurrentInputConnection();
 
+    if (com.anysoftkeyboard.keyboards.PersianMod.isLanguageKey(primaryCode)) {
+      final String id =
+          com.anysoftkeyboard.keyboards.PersianMod.keyboardIdForKey(this, primaryCode);
+      if (id != null) {
+        getKeyboardSwitcher().nextAlphabetKeyboard(getCurrentInputEditorInfo(), id);
+      }
+      return;
+    }
+
     switch (primaryCode) {
       case KeyCodes.DELETE:
         if (ic != null) {

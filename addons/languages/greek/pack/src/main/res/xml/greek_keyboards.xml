@@ -11,7 +11,7 @@
         defaultDictionaryLocale="el"
         description="Created with help from Dogas Giannis"
         iconResId="@drawable/ic_status_greek"
-        id="a731582b-9ad9-4e12-865c-8cb2655030d1"
+        id="3542e7ed-63c6-5b35-9382-5d08f8fa5d11"
         index="1"
         layoutResId="@xml/greek_qwerty"
         nameResId="@string/greek_keyboard_name" />
@@ -19,7 +19,7 @@
         defaultDictionaryLocale="el"
         description="For Ancient Greek"
         iconResId="@drawable/ic_status_greek"
-        id="48decb20-63ac-11ef-8664-0800200c9a66"
+        id="ed40f8dc-1f39-55df-a5a9-2d451fbe0d0e"
         index="2"
         layoutResId="@xml/greek_qwerty_polytonic"
         nameResId="@string/koine_greek_keyboard_name" />

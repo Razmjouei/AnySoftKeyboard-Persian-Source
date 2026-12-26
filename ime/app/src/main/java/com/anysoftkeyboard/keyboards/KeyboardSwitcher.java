@@ -801,6 +801,13 @@ public class KeyboardSwitcher {
             (mInputView != null) ? mInputView.getThemedKeyboardDimens() : mKeyboardDimens);
       }
     }
+    final String locale = keyboard.getDefaultDictionaryLocale();
+    final boolean persian = locale != null && locale.startsWith("fa");
+    if (persian != PersianMod.sPersianActive) {
+      PersianMod.sPersianActive = persian;
+      // the symbols keyboards depend on the language, so build them again
+      mSymbolsKeyboardsArray = new AnyKeyboard[SYMBOLS_KEYBOARDS_COUNT];
+    }
     if (editorInfo != null && !TextUtils.isEmpty(editorInfo.packageName)) {
       mAlphabetKeyboardIndexByPackageId.put(
           editorInfo.packageName, keyboard.getKeyboardAddOn().getId());

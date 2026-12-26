@@ -122,8 +122,64 @@ public abstract class AnyKeyboard extends Keyboard {
     super.loadKeyboard(keyboardDimens);
 
     addGenericRows(keyboardDimens, topRowPlugin, bottomRowPlugin);
+    if (!(this instanceof AnyPopupKeyboard) && !(this instanceof GenericRowKeyboard)) {
+      applyPersianMod();
+      addLanguageRow(keyboardDimens);
+    }
     initKeysMembers(mLocalContext, keyboardDimens);
     fixEdgeFlags();
+  }
+
+  private void applyPersianMod() {
+    final boolean persian;
+    if (isAlphabetKeyboard()) {
+      final String locale = getDefaultDictionaryLocale();
+      persian = locale != null && locale.startsWith("fa");
+    } else {
+      final String id = String.valueOf(getKeyboardId());
+      persian =
+          PersianMod.sPersianActive
+              && (id.equals("symbols_keyboard") || id.equals("alt_symbols_keyboard"));
+    }
+    if (!persian) return;
+    // passwords, e-mail addresses and URLs keep English digits
+    final boolean digits =
+        mKeyboardMode == KEYBOARD_ROW_MODE_NORMAL || mKeyboardMode == KEYBOARD_ROW_MODE_IM;
+    PersianMod.localize(getKeys(), digits);
+  }
+
+  private void addLanguageRow(@NonNull KeyboardDimens keyboardDimens) {
+    final List<String> labels = PersianMod.languageLabels(mLocalContext);
+    if (labels.size() < 2) return;
+
+    final Row row = new Row(this);
+    row.defaultHeightCode = -2;
+    final int slot = keyboardDimens.getKeyboardMaxWidth() / labels.size();
+    final int gap = (int) keyboardDimens.getKeyHorizontalGap();
+    final List<Key> rowKeys = new ArrayList<>();
+    for (int index = 0; index < labels.size(); index++) {
+      final AnyKey key = new AnyKey(row, keyboardDimens);
+      key.mCodes = new int[] {PersianMod.LANGUAGE_KEY_BASE - index};
+      key.mShiftedCodes = key.mCodes;
+      key.label = labels.get(index);
+      key.width = slot - gap;
+      key.x = index * slot + gap / 2;
+      key.y = 0;
+      key.setAsLanguageKey();
+      key.edgeFlags =
+          EDGE_TOP
+              | (index == 0 ? EDGE_LEFT : 0)
+              | (index == labels.size() - 1 ? EDGE_RIGHT : 0);
+      rowKeys.add(key);
+    }
+
+    final int rowHeight = rowKeys.get(0).height + row.verticalGap;
+    final List<Key> keys = getKeys();
+    for (Key key : keys) {
+      key.y += rowHeight;
+    }
+    keys.addAll(0, rowKeys);
+    mGenericRowsHeight += rowHeight;
   }
 
   private void fixEdgeFlags() {
@@ -776,6 +832,12 @@ public abstract class AnyKeyboard extends Keyboard {
 
     public AnyKey(Row row, KeyboardDimens keyboardDimens) {
       super(row, keyboardDimens);
+    }
+
+    void setAsLanguageKey() {
+      mEnabled = true;
+      mFunctionalKey = true;
+      showPreview = false;
     }
 
     public AnyKey(

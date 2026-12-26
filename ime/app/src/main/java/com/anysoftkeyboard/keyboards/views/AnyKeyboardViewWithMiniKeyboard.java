@@ -133,6 +133,17 @@ public class AnyKeyboardViewWithMiniKeyboard extends SizeSensitiveAnyKeyboardVie
   @NonNull
   protected AnyPopupKeyboard createPopupKeyboardForKey(
       @NonNull AddOn keyboardAddOn, @NonNull Keyboard.Key popupKey) {
+    if (popupKey.popupTexts != null) {
+      final AnyPopupKeyboard popup =
+          new AnyPopupKeyboard(
+              mDefaultAddOn,
+              getContext().getApplicationContext(),
+              com.anysoftkeyboard.keyboards.PersianMod.placeholders(popupKey.popupTexts.length),
+              mMiniKeyboard.getThemedKeyboardDimens(),
+              "");
+      com.anysoftkeyboard.keyboards.PersianMod.applyPopupTexts(popup, popupKey.popupTexts);
+      return popup;
+    }
     if (popupKey.popupCharacters != null) {
       // in this case, we must use ASK's context to inflate views and XMLs
       return new AnyPopupKeyboard(
