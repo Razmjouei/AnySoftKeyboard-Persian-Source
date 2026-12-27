@@ -1,4 +1,4 @@
-name: Build AnySoftKeyboard CD APK
+name: Build Persian CD pack
 
 on:
   workflow_dispatch:
@@ -42,13 +42,13 @@ jobs:
           mkdir -p "$HOME/.android"
           echo "$KEYSTORE" | base64 -d > "$HOME/.android/debug.keystore"
 
-      - name: Build keyboard APK
-        run: ./gradlew :ime:app:assembleDebug
+      - name: Build Persian pack APK
+        run: ./gradlew :addons:languages:persian:apk:assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v6.0.0
         with:
-          name: Keyboard-CD-APK
-          path: ime/app/build/outputs/apk/debug/*.apk
+          name: Persian-CD-APK
+          path: addons/languages/persian/apk/build/outputs/apk/debug/*.apk
           if-no-files-found: error
           retention-days: 7
