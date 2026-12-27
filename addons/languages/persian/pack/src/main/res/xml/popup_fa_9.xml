@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Keyboard xmlns:android="http://schemas.android.com/apk/res/android" android:keyWidth="10%p">
     <Row>
-        <Key android:codes="41" android:keyLabel="(" android:keyEdgeFlags="left"/>
+        <Key android:keyOutputText=")" android:keyLabel="(" android:keyEdgeFlags="left"/>
         <Key android:codes="93" android:keyLabel="["/>
         <Key android:codes="125" android:keyLabel="{"/>
-        <Key android:codes="247" android:keyLabel="÷" android:keyEdgeFlags="right"/>
+        <Key android:codes="247" android:keyLabel="÷"/>
+        <Key android:keyOutputText="۹/۸" android:keyLabel="۹/۸"/>
+        <Key android:keyOutputText="۹/۱۰" android:keyLabel="۹/۱۰"/>
+        <Key android:codes="8313" android:keyLabel="⁹" android:keyEdgeFlags="right"/>
+    </Row>
+    <Row>
+        <Key android:codes="8329" android:keyLabel="₉" android:keyEdgeFlags="left|right"/>
     </Row>
 </Keyboard>
