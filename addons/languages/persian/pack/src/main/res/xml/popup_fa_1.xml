@@ -5,21 +5,7 @@
         <Key android:codes="126" android:keyLabel="~"/>
         <Key android:codes="563" android:keyLabel="ȳ"/>
         <Key android:codes="562" android:keyLabel="Ȳ"/>
-        <Key android:keyOutputText="۱/۱" android:keyLabel="۱/۱"/>
-        <Key android:keyOutputText="۱/۲" android:keyLabel="۱/۲"/>
-        <Key android:keyOutputText="۱/۳" android:keyLabel="۱/۳" android:keyEdgeFlags="right"/>
-    </Row>
-    <Row>
-        <Key android:keyOutputText="۱/۴" android:keyLabel="۱/۴" android:keyEdgeFlags="left"/>
-        <Key android:keyOutputText="۱/۵" android:keyLabel="۱/۵"/>
-        <Key android:keyOutputText="۱/۶" android:keyLabel="۱/۶"/>
-        <Key android:keyOutputText="۱/۷" android:keyLabel="۱/۷"/>
-        <Key android:keyOutputText="۱/۸" android:keyLabel="۱/۸"/>
-        <Key android:keyOutputText="۱/۹" android:keyLabel="۱/۹"/>
-        <Key android:keyOutputText="۱/۱۰" android:keyLabel="۱/۱۰" android:keyEdgeFlags="right"/>
-    </Row>
-    <Row>
-        <Key android:codes="185" android:keyLabel="¹" android:keyEdgeFlags="left"/>
+        <Key android:codes="185" android:keyLabel="¹"/>
         <Key android:codes="8321" android:keyLabel="₁" android:keyEdgeFlags="right"/>
     </Row>
 </Keyboard>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Keyboard xmlns:android="http://schemas.android.com/apk/res/android" android:keyWidth="9%p">
+    <!-- One row, read right to left from alef-madda. The widths put alef-madda right above
+         the alef key: the popup is clamped to the left screen edge. -->
+    <Row>
+        <Key android:codes="1649" android:keyLabel="ٱ" android:keyEdgeFlags="left"/>
+        <Key android:codes="1573" android:keyLabel="إ"/>
+        <Key android:codes="1571" android:keyLabel="أ"/>
+        <Key android:codes="1569" android:keyLabel="ء"/>
+        <Key android:codes="8722" android:keyLabel="−"/>
+        <Key android:codes="1570" android:keyLabel="آ" android:keyWidth="10%p" android:horizontalGap="5%p" android:keyEdgeFlags="right"/>
+    </Row>
+</Keyboard>

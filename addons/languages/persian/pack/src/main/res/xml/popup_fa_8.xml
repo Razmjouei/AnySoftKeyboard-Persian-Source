@@ -3,18 +3,6 @@
     <Row>
         <Key android:codes="42" android:keyLabel="*" android:keyEdgeFlags="left"/>
         <Key android:codes="215" android:keyLabel="×"/>
-        <Key android:keyOutputText="۸/۱" android:keyLabel="۸/۱"/>
-        <Key android:keyOutputText="۸/۲" android:keyLabel="۸/۲"/>
-        <Key android:keyOutputText="۸/۳" android:keyLabel="۸/۳"/>
-        <Key android:keyOutputText="۸/۴" android:keyLabel="۸/۴"/>
-        <Key android:keyOutputText="۸/۵" android:keyLabel="۸/۵" android:keyEdgeFlags="right"/>
-    </Row>
-    <Row>
-        <Key android:keyOutputText="۸/۶" android:keyLabel="۸/۶" android:keyEdgeFlags="left"/>
-        <Key android:keyOutputText="۸/۷" android:keyLabel="۸/۷"/>
-        <Key android:keyOutputText="۸/۸" android:keyLabel="۸/۸"/>
-        <Key android:keyOutputText="۸/۹" android:keyLabel="۸/۹"/>
-        <Key android:keyOutputText="۸/۱۰" android:keyLabel="۸/۱۰"/>
         <Key android:codes="8312" android:keyLabel="⁸"/>
         <Key android:codes="8328" android:keyLabel="₈" android:keyEdgeFlags="right"/>
     </Row>

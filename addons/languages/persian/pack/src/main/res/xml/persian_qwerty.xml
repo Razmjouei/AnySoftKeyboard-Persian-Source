@@ -8,13 +8,13 @@
 
     <!-- ردیف اعداد فارسی: جای ردیف مشترک را فقط در همین کیبورد می‌گیرد -->
     <Row android:rowEdgeFlags="top" android:keyWidth="10%p" android:keyHeight="@integer/key_short_height">
-        <Key android:codes="1777" android:keyLabel="۱" ask:shiftedCodes="1777" android:popupKeyboard="@xml/popup_fa_1" ask:hintLabel="ȳ ۱/۲" android:keyEdgeFlags="left"/>
-        <Key android:codes="1778" android:keyLabel="۲" ask:shiftedCodes="1778" android:popupKeyboard="@xml/popup_fa_2" ask:hintLabel="۲/۳"/>
-        <Key android:codes="1779" android:keyLabel="۳" ask:shiftedCodes="1779" android:popupKeyboard="@xml/popup_fa_3" ask:hintLabel="۳/۲"/>
-        <Key android:codes="1780" android:keyLabel="۴" ask:shiftedCodes="1780" android:popupKeyboard="@xml/popup_fa_4" ask:hintLabel="۴/۳"/>
+        <Key android:codes="1777" android:keyLabel="۱" ask:shiftedCodes="1777" android:popupKeyboard="@xml/popup_fa_1" ask:hintLabel="ȳ" android:keyEdgeFlags="left"/>
+        <Key android:codes="1778" android:keyLabel="۲" ask:shiftedCodes="1778" android:popupKeyboard="@xml/popup_fa_2"/>
+        <Key android:codes="1779" android:keyLabel="۳" ask:shiftedCodes="1779" android:popupKeyboard="@xml/popup_fa_3"/>
+        <Key android:codes="1780" android:keyLabel="۴" ask:shiftedCodes="1780" android:popupKeyboard="@xml/popup_fa_4"/>
         <Key android:codes="1781" android:keyLabel="۵" ask:shiftedCodes="1642" android:popupKeyboard="@xml/popup_fa_5" ask:hintLabel="٪"/>
-        <Key android:codes="1782" android:keyLabel="۶" ask:shiftedCodes="1782" android:popupKeyboard="@xml/popup_fa_6" ask:hintLabel="۶/۵"/>
-        <Key android:codes="1783" android:keyLabel="۷" ask:shiftedCodes="1783" android:popupKeyboard="@xml/popup_fa_7" ask:hintLabel="۷/۶"/>
+        <Key android:codes="1782" android:keyLabel="۶" ask:shiftedCodes="1782" android:popupKeyboard="@xml/popup_fa_6"/>
+        <Key android:codes="1783" android:keyLabel="۷" ask:shiftedCodes="1783" android:popupKeyboard="@xml/popup_fa_7"/>
         <Key android:codes="1784" android:keyLabel="۸" ask:shiftedCodes="42" android:popupKeyboard="@xml/popup_fa_8" ask:hintLabel="* ×"/>
         <Key android:codes="1785" android:keyLabel="۹" ask:shiftedCodes="40" android:popupKeyboard="@xml/popup_fa_9" ask:hintLabel="([{"/>
         <Key android:codes="1776" android:keyLabel="۰" ask:shiftedCodes="41" android:popupKeyboard="@xml/popup_fa_0" ask:hintLabel=")]}" android:keyEdgeFlags="right"/>
@@ -39,8 +39,8 @@
         <Key android:codes="1594" android:keyLabel="غ" android:popupKeyboard="@xml/popup_fa_ghain" ask:hintLabel="]"/>
         <Key android:codes="1593" android:keyLabel="ع"/>
         <Key android:codes="1607" android:keyLabel="ه" android:popupKeyboard="@xml/popup_persian_heh" ask:hintLabel="هٔ"/>
-        <Key android:codes="1582" android:keyLabel="خ"/>
-        <Key android:codes="1581" android:keyLabel="ح"/>
+        <Key android:codes="1582" android:keyLabel="خ" android:popupKeyboard="@xml/popup_fa_kheh" ask:hintLabel="{"/>
+        <Key android:codes="1581" android:keyLabel="ح" android:popupKeyboard="@xml/popup_fa_heh_jimi" ask:hintLabel="}"/>
         <Key android:codes="1580" android:keyLabel="ج" android:popupCharacters="&#1643;&#1644;" ask:hintLabel="٫" android:keyEdgeFlags="right"/>
     </Row>
 
@@ -50,7 +50,7 @@
         <Key android:codes="1740" android:keyLabel="ی" android:popupCharacters="&#1574;&#1610;&#1609;"/>
         <Key android:codes="1576" android:keyLabel="ب" android:popupCharacters="_" ask:hintLabel="_"/>
         <Key android:codes="1604" android:keyLabel="ل"/>
-        <Key android:codes="1575" android:keyLabel="ا" android:popupCharacters="&#1570;&#8722;&#1569;&#1571;&#1573;&#1649;" ask:hintLabel="−"/>
+        <Key android:codes="1575" android:keyLabel="ا" android:popupKeyboard="@xml/popup_fa_alef" ask:hintLabel="−"/>
         <Key android:codes="1578" android:keyLabel="ت" android:popupCharacters="&#1577;+" ask:hintLabel="+"/>
         <Key android:codes="1606" android:keyLabel="ن" android:popupKeyboard="@xml/popup_fa_noon" ask:hintLabel="("/>
         <Key android:codes="1605" android:keyLabel="م" android:popupKeyboard="@xml/popup_fa_meem" ask:hintLabel=")"/>
