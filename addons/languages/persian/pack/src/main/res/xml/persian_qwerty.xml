@@ -8,16 +8,16 @@
 
     <!-- ردیف اعداد فارسی: جای ردیف مشترک را فقط در همین کیبورد می‌گیرد -->
     <Row android:rowEdgeFlags="top" android:keyWidth="10%p" android:keyHeight="@integer/key_short_height">
-        <Key android:codes="1777" android:keyLabel="۱" ask:shiftedCodes="33" android:popupKeyboard="@xml/popup_fa_1" android:keyEdgeFlags="left"/>
-        <Key android:codes="1778" android:keyLabel="۲" ask:shiftedCodes="64" android:popupKeyboard="@xml/popup_fa_2"/>
-        <Key android:codes="1779" android:keyLabel="۳" ask:shiftedCodes="35" android:popupKeyboard="@xml/popup_fa_3"/>
-        <Key android:codes="1780" android:keyLabel="۴" ask:shiftedCodes="36" android:popupKeyboard="@xml/popup_fa_4"/>
-        <Key android:codes="1781" android:keyLabel="۵" ask:shiftedCodes="1642" android:popupKeyboard="@xml/popup_fa_5"/>
-        <Key android:codes="1782" android:keyLabel="۶" ask:shiftedCodes="94" android:popupKeyboard="@xml/popup_fa_6"/>
-        <Key android:codes="1783" android:keyLabel="۷" ask:shiftedCodes="38" android:popupKeyboard="@xml/popup_fa_7"/>
-        <Key android:codes="1784" android:keyLabel="۸" ask:shiftedCodes="42" android:popupKeyboard="@xml/popup_fa_8"/>
-        <Key android:codes="1785" android:keyLabel="۹" ask:shiftedCodes="40" android:popupKeyboard="@xml/popup_fa_9"/>
-        <Key android:codes="1776" android:keyLabel="۰" ask:shiftedCodes="41" android:popupKeyboard="@xml/popup_fa_0" android:keyEdgeFlags="right"/>
+        <Key android:codes="1777" android:keyLabel="۱" ask:shiftedCodes="33" android:popupKeyboard="@xml/popup_fa_1" ask:hintLabel="! ȳ" android:keyEdgeFlags="left"/>
+        <Key android:codes="1778" android:keyLabel="۲" ask:shiftedCodes="64" android:popupKeyboard="@xml/popup_fa_2" ask:hintLabel="@ ۱/۲"/>
+        <Key android:codes="1779" android:keyLabel="۳" ask:shiftedCodes="35" android:popupKeyboard="@xml/popup_fa_3" ask:hintLabel="# ۱/۳"/>
+        <Key android:codes="1780" android:keyLabel="۴" ask:shiftedCodes="36" android:popupKeyboard="@xml/popup_fa_4" ask:hintLabel="$ ۱/۴"/>
+        <Key android:codes="1781" android:keyLabel="۵" ask:shiftedCodes="1642" android:popupKeyboard="@xml/popup_fa_5" ask:hintLabel="٪"/>
+        <Key android:codes="1782" android:keyLabel="۶" ask:shiftedCodes="94" android:popupKeyboard="@xml/popup_fa_6" ask:hintLabel="^"/>
+        <Key android:codes="1783" android:keyLabel="۷" ask:shiftedCodes="38" android:popupKeyboard="@xml/popup_fa_7" ask:hintLabel="&amp;"/>
+        <Key android:codes="1784" android:keyLabel="۸" ask:shiftedCodes="42" android:popupKeyboard="@xml/popup_fa_8" ask:hintLabel="* ×"/>
+        <Key android:codes="1785" android:keyLabel="۹" ask:shiftedCodes="41" android:popupKeyboard="@xml/popup_fa_9" ask:hintLabel="([{"/>
+        <Key android:codes="1776" android:keyLabel="۰" ask:shiftedCodes="40" android:popupKeyboard="@xml/popup_fa_0" ask:hintLabel=")]}" android:keyEdgeFlags="right"/>
     </Row>
 
     <Row>
