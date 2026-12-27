@@ -2,15 +2,19 @@
 <Keyboard xmlns:android="http://schemas.android.com/apk/res/android" android:keyWidth="10%p">
     <Row>
         <Key android:codes="1642" android:keyLabel="٪" android:keyEdgeFlags="left"/>
+        <Key android:keyOutputText="۵/۱" android:keyLabel="۵/۱"/>
+        <Key android:keyOutputText="۵/۲" android:keyLabel="۵/۲"/>
+        <Key android:keyOutputText="۵/۳" android:keyLabel="۵/۳"/>
         <Key android:keyOutputText="۵/۴" android:keyLabel="۵/۴"/>
-        <Key android:keyOutputText="۵/۶" android:keyLabel="۵/۶"/>
-        <Key android:keyOutputText="۵/۷" android:keyLabel="۵/۷"/>
-        <Key android:keyOutputText="۵/۸" android:keyLabel="۵/۸"/>
-        <Key android:keyOutputText="۵/۹" android:keyLabel="۵/۹"/>
-        <Key android:keyOutputText="۵/۱۰" android:keyLabel="۵/۱۰" android:keyEdgeFlags="right"/>
+        <Key android:keyOutputText="۵/۵" android:keyLabel="۵/۵"/>
+        <Key android:keyOutputText="۵/۶" android:keyLabel="۵/۶" android:keyEdgeFlags="right"/>
     </Row>
     <Row>
-        <Key android:codes="8309" android:keyLabel="⁵" android:keyEdgeFlags="left"/>
+        <Key android:keyOutputText="۵/۷" android:keyLabel="۵/۷" android:keyEdgeFlags="left"/>
+        <Key android:keyOutputText="۵/۸" android:keyLabel="۵/۸"/>
+        <Key android:keyOutputText="۵/۹" android:keyLabel="۵/۹"/>
+        <Key android:keyOutputText="۵/۱۰" android:keyLabel="۵/۱۰"/>
+        <Key android:codes="8309" android:keyLabel="⁵"/>
         <Key android:codes="8325" android:keyLabel="₅" android:keyEdgeFlags="right"/>
     </Row>
 </Keyboard>

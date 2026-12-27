@@ -11,6 +11,10 @@
         <Key android:codes="95" android:keyLabel="_" android:keyEdgeFlags="left"/>
         <Key android:codes="43" android:keyLabel="+"/>
         <Key android:codes="176" android:keyLabel="°"/>
-        <Key android:codes="8709" android:keyLabel="∅" android:keyEdgeFlags="right"/>
+        <Key android:codes="8709" android:keyLabel="∅"/>
+        <Key android:codes="8304" android:keyLabel="⁰" android:keyEdgeFlags="right"/>
+    </Row>
+    <Row>
+        <Key android:codes="8320" android:keyLabel="₀" android:keyEdgeFlags="left|right"/>
     </Row>
 </Keyboard>

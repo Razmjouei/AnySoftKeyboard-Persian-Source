@@ -1,9 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Keyboard xmlns:android="http://schemas.android.com/apk/res/android" android:keyWidth="10%p">
     <Row>
-        <Key android:keyOutputText="۶/۵" android:keyLabel="۶/۵" android:keyEdgeFlags="left"/>
-        <Key android:keyOutputText="۶/۷" android:keyLabel="۶/۷"/>
-        <Key android:keyOutputText="۶/۸" android:keyLabel="۶/۸"/>
+        <Key android:keyOutputText="۶/۱" android:keyLabel="۶/۱" android:keyEdgeFlags="left"/>
+        <Key android:keyOutputText="۶/۲" android:keyLabel="۶/۲"/>
+        <Key android:keyOutputText="۶/۳" android:keyLabel="۶/۳"/>
+        <Key android:keyOutputText="۶/۴" android:keyLabel="۶/۴"/>
+        <Key android:keyOutputText="۶/۵" android:keyLabel="۶/۵"/>
+        <Key android:keyOutputText="۶/۶" android:keyLabel="۶/۶"/>
+        <Key android:keyOutputText="۶/۷" android:keyLabel="۶/۷" android:keyEdgeFlags="right"/>
+    </Row>
+    <Row>
+        <Key android:keyOutputText="۶/۸" android:keyLabel="۶/۸" android:keyEdgeFlags="left"/>
         <Key android:keyOutputText="۶/۹" android:keyLabel="۶/۹"/>
         <Key android:keyOutputText="۶/۱۰" android:keyLabel="۶/۱۰"/>
         <Key android:codes="8310" android:keyLabel="⁶"/>
